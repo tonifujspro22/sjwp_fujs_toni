@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="hr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Popis Vježbi</title>
+    <style>
+      :root {
+        --bg-color: #0f172a;
+        --card-bg: #1e293b;
+        --text-main: #f8fafc;
+        --text-muted: #94a3b8;
+        --accent: #38bdf8;
+        --accent-hover: #0284c7;
+        --border-color: #334155;
+      }
+
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      }
+
+      body {
+        background-color: var(--bg-color);
+        color: var(--text-main);
+        line-height: 1.6;
+        padding: 2rem 1rem;
+      }
+
+      .container {
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      header {
+        text-align: center;
+        margin-bottom: 3rem;
+      }
+
+      header h1 {
+        font-size: 2.5rem;
+        color: var(--accent);
+        margin-bottom: 0.5rem;
+      }
+
+      header p {
+        color: var(--text-muted);
+        font-size: 1.1rem;
+      }
+
+      .category-title {
+        font-size: 1.5rem;
+        margin: 2rem 0 1rem;
+        padding-bottom: 0.5rem;
+        border-bottom: 2px solid var(--border-color);
+        color: #e2e8f0;
+      }
+
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+        gap: 1.5rem;
+      }
+
+      .card {
+        background-color: var(--card-bg);
+        border: 1px solid var(--border-color);
+        border-radius: 12px;
+        padding: 1.5rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition:
+          transform 0.2s ease,
+          box-shadow 0.2s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        border-color: var(--accent);
+      }
+
+      .card h3 {
+        text-align: center;
+        font-size: 1.25rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .card p {
+        color: var(--text-muted);
+        font-size: 0.95rem;
+        margin-bottom: 1.5rem;
+        text-align: center;
+      }
+
+      .btn {
+        display: inline-block;
+        text-align: center;
+        background-color: var(--accent);
+        color: #0f172a;
+        font-weight: bold;
+        text-decoration: none;
+        padding: 0.75rem 1rem;
+        border-radius: 8px;
+        transition: background-color 0.2s ease;
+      }
+
+      .btn:hover {
+        background-color: var(--accent-hover);
+        color: #ffffff;
+      }
+
+      footer {
+        text-align: center;
+        margin-top: 4rem;
+        color: var(--text-muted);
+        font-size: 0.9rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>Toni Fujs</h1>
+        <p>Odaberi vježbu s popisa i otvori materijale ili video upute</p>
+      </header>
+
+      <!-- KATEGORIJA 1 -->
+      <h2 class="category-title">Vjezbe</h2>
+      <div class="grid">
+        <!-- VJEŽBA 1 -->
+        <div class="card">
+          <div>
+            <h3>Bahrain</h3>
+            <p>Zastava države Bahrain</p>
+          </div>
+          <!-- OVDJE UBACI LINK UMJESTO ZNAKA # -->
+          <a href="bahrain.html" target="_blank" class="btn">Otvori vježbu</a>
+        </div>
+
+        <!-- VJEŽBA 2 -->
+        <div class="card">
+          <div>
+            <h3>Bosna i Hercegovina</h3>
+            <p>Zastava države Bosna i Hercegovina</p>
+          </div>
+          <!-- OVDJE UBACI LINK UMJESTO ZNAKA # -->
+          <a href="vjezba_pos.html" target="_blank" class="btn"
+            >Otvori vježbu</a
+          >
+        </div>
+
+        <!-- VJEŽBA 3 -->
+        <div class="card">
+          <div>
+            <h3>Obrasci</h3>
+            <p>forms vjezbe</p>
+          </div>
+          <!-- OVDJE UBACI LINK UMJESTO ZNAKA # -->
+          <a href="./forms/forms.html" target="_blank" class="btn"
+            >Otvori vježbu</a
+          >
+        </div>
+      </div>
+
+      <!-- KATEGORIJA 2 -->
+      <h2 class="category-title">Donji dio tijela i Core</h2>
+      <div class="grid">
+        <!-- VJEŽBA 4 -->
+        <div class="card">
+          <div>
+            <h3>PH skala</h3>
+            <p>Skala za mjerenje pH vrijednosti sa CSS</p>
+          </div>
+          <!-- OVDJE UBACI LINK UMJESTO ZNAKA # -->
+          <a href="./sjwp neodredeno/phscale.html" target="_blank" class="btn"
+            >Otvori vježbu</a
+          >
+        </div>
+
+        <!-- VJEŽBA 5 -->
+        <div class="card">
+          <div>
+            <h3>CSS</h3>
+            <p>vjezba boji i fonta.</p>
+          </div>
+          <!-- OVDJE UBACI LINK UMJESTO ZNAKA # -->
+          <a
+            href="./colors and font/CSS_Box_Model/vjezba1.html"
+            target="_blank"
+            class="btn"
+            >Otvori vježbu</a
+          >
+        </div>
+
+        <!-- VJEŽBA 6 -->
+        <div class="card">
+          <div>
+            <h3>Pile</h3>
+            <p>Pile u CSS-u</p>
+          </div>
+          <!-- OVDJE UBACI LINK UMJESTO ZNAKA # -->
+          <a href="./pile.html" target="_blank" class="btn">Otvori vježbu</a>
+        </div>
+      </div>
+
+      <footer>
+        <p>&copy; 2026 Popis Vježbi. Sva prava pridržana.</p>
+      </footer>
+    </div>
+  </body>
+</html>
